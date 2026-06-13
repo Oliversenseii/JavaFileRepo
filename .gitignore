@@ -1,0 +1,19 @@
+# Maven build output
+target/
+
+# IDE outputs
+out/
+.idea/
+*.iml
+.vscode/
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local run scripts
+run.bat
+
+# App auto-save (stored in user home, not in project)
+# ~/JavaFileRepo/repo-state.json  ← this is OUTSIDE the project folder, so nothing to ignore here
